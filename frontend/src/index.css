@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply min-h-screen bg-zinc-950 text-zinc-100 antialiased font-sans selection:bg-violet-500/25 selection:text-white;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-zinc-900/55 backdrop-blur-xl border border-zinc-700/40 shadow-xl shadow-black/20;
+  }
+}

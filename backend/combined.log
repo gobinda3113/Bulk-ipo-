@@ -1,0 +1,24 @@
+[16:03:24] INFO  ═══════════════════════════════════════════
+[16:03:24] INFO    Backend server running on port 3001
+[16:03:24] INFO    Security: helmet enabled
+[16:03:24] INFO    Logging:  winston → console + file
+[16:03:24] INFO  ═══════════════════════════════════════════
+[16:42:51] ERROR GET /api/companies → 400 (4ms)
+[16:45:18] INFO  [puppeteer] Using executable: C:\Program Files\Google\Chrome\Application\chrome.exe
+[16:45:21] INFO  [captcha] initial from DOM data URL len= 2288
+[16:45:22] INFO  [initSession] Session 0cc73dd3-84b2-4039-9f1a-e9962ecc9e15 created. 263 companies. listenNetwork=false
+[16:45:22] INFO  GET /api/init → 200 (4444ms)
+[16:55:38] INFO  [session] TTL expired: 0cc73dd3-84b2-4039-9f1a-e9962ecc9e15
+[20:30:10] INFO  ═══════════════════════════════════════════
+[20:30:10] INFO    Backend server running on port 3001
+[20:30:10] INFO    Security: helmet enabled
+[20:30:10] INFO    Logging:  winston → console + file
+[20:30:10] INFO  ═══════════════════════════════════════════
+[20:32:50] INFO  [puppeteer] Using executable: C:\Program Files\Google\Chrome\Application\chrome.exe
+[20:32:56] INFO  [captcha] initial from DOM data URL len= 3280
+[20:32:57] INFO  [initSession] Session 280f8e29-dccd-4ec4-b7f5-6e73bbd49261 created. 265 companies. listenNetwork=false
+[20:32:57] INFO  GET /api/init → 200 (7145ms)
+[20:33:17] INFO  [captcha:dom] timeout
+[20:33:17] ERROR [refreshCaptcha] Error: Could not grab new captcha after page reload
+[20:33:17] ERROR POST /api/refresh-captcha → 500 (7121ms)
+[20:44:10] INFO  [session] TTL expired: 280f8e29-dccd-4ec4-b7f5-6e73bbd49261

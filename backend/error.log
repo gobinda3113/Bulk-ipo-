@@ -1,0 +1,3 @@
+[16:42:51] ERROR GET /api/companies → 400 (4ms)
+[20:33:17] ERROR [refreshCaptcha] Error: Could not grab new captcha after page reload
+[20:33:17] ERROR POST /api/refresh-captcha → 500 (7121ms)
